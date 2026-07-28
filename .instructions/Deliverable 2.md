@@ -2,7 +2,7 @@
 ## Goal: ##
 _Create a Java program using Unit 2 topics to demonstrate knowledge and mastery._
 
-You will not need the [ClassDefinition.java](../ClassDefinition.java) file for this deliverable. **You may delete it or leave it in place.**
+You will not need the [WeightedRandom.java](../ClassDefinition.java) file for this deliverable. **You may delete it or leave it in place.**
 
 ## Requirements: ##
 2. Your project must use materials from, **and restricted to**, topics we've covered so far in a useful way. Specifically: 

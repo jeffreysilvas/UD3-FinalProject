@@ -4,7 +4,7 @@ _Create a Java program using Unit 1 topics to demonstrate knowledge and mastery.
 
 You may work in groups of up to 3, note the requirements change slightly (see rubric below).
 
-You will not need the [ClassDefinition.java](../ClassDefinition.java) or the [UtilityBelt.java](../UtilityBelt.java) files for this deliverable. **You may delete them or leave them in place.**
+You will not need the [WeightedRandom.java](../ClassDefinition.java) or the [UtilityBelt.java](../UtilityBelt.java) files for this deliverable. **You may delete them or leave them in place.**
 
 ## Requirements/Rubric: ##
 1. Your project must use materials from, **and restricted to**, topics we've covered so far:
