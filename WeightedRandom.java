@@ -9,9 +9,21 @@
 -----------------------------------------
 Reward
 -----------------------------------------
-<data, i.e. variables>
+-DEFAULT_NAME: String
+-DEFAULT_WEIGHT: float
+-DEFAULT_PAYOUT: float
+-name: String
+-weight: float
+-payout: float
 -----------------------------------------
-<actions, i.e. methods>
++getName(): String
++getWeight(): float
++getPayout(): float
++setName(name: String): boolean
++setWeight(weight: float): boolean
++setPayout(payout: float): boolean
++equals(other: WeightedRandom): boolean
++toString(): String
 -----------------------------------------
 */
 
@@ -78,6 +90,10 @@ public class WeightedRandom // don't forget to rename here and rename the file t
             return false;
         }
         return (this.name.equals(other.name)) && this.payout == other.payout && this.weight == other.weight;
+    }
+
+    public String toString() {
+        return String.format("NAME: %s, WEIGHT: %f, PAYOUT: %f", name, weight, payout);
     }
     /***** HELPER METHODS *****/
 
