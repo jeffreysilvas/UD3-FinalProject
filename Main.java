@@ -8,17 +8,27 @@
 *	Let's Go Gambling!
 *********************************************
 *	PROGRAM DESCRIPTION:
-*	<1-2 sentences describing overall program>
+*	A fictional gambling game so you can indulge without spending real money
 *********************************************
 *	ALGORITHM:
-*	<Pseudocode here>
+*	while(isPlaying) {
+ *	  game = getInput()
+ *	  run(game)
+ *	}
 *********************************************
 *	STATIC METHODS:
-* <UML style list of static methods>
+* +getPennyReward(): WeightedRandom
+ * +playPenny(): void
+ * +playLuckyNumber(): void
+ * +playDNB(betAmount: float): void
+ * +entryPoint(): void
+ * +exitPoint(): void
+ * +gameSelection(): void
 *********************************************
 *	ALL IMPORTED PACKAGES NEEDED AND PURPOSE:
  *	Not used for UD1
-*	<ex: Scanner= used for console input>
+*	Random=used for randomness in gambling games
+ *Scanner=Used for user input (though UtilityBelt is relied on unless I specifically needed to parse a float)
 *********************************************/
 
 // <IMPORTS GO HERE - Not used for UD1>
